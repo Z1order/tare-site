@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tare — see what your weight is actually doing</title>
+<meta name="description" content="A private weight tracker for iPhone. Tare draws the trend underneath the day-to-day noise, so a heavy Sunday does not read as a setback. No account, no ads, no tracking.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+
+<header class="site">
+	<span class="mark" aria-hidden="true"></span>
+	<h1>Tare</h1>
+	<nav class="sub">
+		<a href="support/">Support</a>
+		<a href="privacy/">Privacy</a>
+	</nav>
+</header>
+
+<p class="lede">You weigh 1.2&nbsp;kg more than yesterday. What does that mean?</p>
+
+<p>Nothing. It means you drank more water, or ate later, or weighed yourself
+with different timing. Body weight swings by a kilo or more from one morning to
+the next on fluid alone, and none of that swing is fat gained or lost. But the
+number is right there on the scale, and it is enough to ruin a good week or to
+flatter a bad one.</p>
+
+<p>Tare is built to ignore it. The number at the top of the screen is not what
+the scale said this morning — it is a <em>smoothed trend</em>, an exponentially
+weighted average that treats one heavy Sunday as what it is: one heavy Sunday.
+Your raw readings are still drawn, as faint dots behind the trend line, so you
+can see exactly how much scatter the trend is cutting through.</p>
+
+<h2>Every number is a trend number</h2>
+
+<p>The 7-day change, the 30-day change, the rate per week, the projected date
+you reach your goal — all of them are computed from the smoothed line, not from
+two readings picked out of the noise. A weight app that tells you "down 0.9&nbsp;kg
+this week" by subtracting last Tuesday from this Tuesday is telling you about
+Tuesdays, not about you.</p>
+
+<h2>It knows which way you are going</h2>
+
+<p>Losing weight is not automatically good. Plenty of people track weight in
+order to gain it, and an app that paints every increase red is wrong for all of
+them. Tare colours a change only once you have set a goal that says which
+direction is forward. Without one, changes are drawn in plain ink.</p>
+
+<p>The same honesty applies to the projection. If your trend is heading away
+from your goal, Tare says so, rather than inventing a date by extrapolating a
+number with the wrong sign.</p>
+
+<h2>Kilograms, pounds or stones</h2>
+
+<p>Pick whichever you think in. Weight is stored in one unit internally and
+converted only for display, so switching never rewrites your history — the same
+readings simply reformat. Stones read properly too: a change shows as
+"1.2&nbsp;lb", not "0&nbsp;st 1.2&nbsp;lb".</p>
+
+<h2>Nothing leaves your phone</h2>
+
+<p>No account. No sign-up. No network requests of any kind — the app works
+identically in Airplane Mode, because there is nowhere for it to call. No
+analytics, no advertising, no third-party SDKs. Your readings are a local
+database on your iPhone. Export them to CSV whenever you like, or delete every
+one of them in two taps.</p>
+
+<div class="shots">
+	<img src="screenshots/1-today.png" alt="The Today screen: trend weight, recent changes, and a chart with the raw readings behind the trend line." loading="lazy">
+	<img src="screenshots/2-goal.png" alt="The goal card with a progress bar and a projected date, above the all-time statistics." loading="lazy">
+	<img src="screenshots/3-history.png" alt="History grouped by month, each reading showing its change from the one before." loading="lazy">
+</div>
+
+<footer>
+	<p>Tare is made by Zidaan Furniturewala.
+	<a href="support/">Support</a> · <a href="privacy/">Privacy</a></p>
+</footer>
+
+</div>
+</body>
+</html>
